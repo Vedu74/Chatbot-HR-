@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>HR AI Agent</title>
+</head>
+<body>
+    <div class="chat-container">
+        <header><h2>HR Analytics AI Agent</h2></header>
+        <div id="chat-box"></div>
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Ask about attrition, hiring, or absenteeism...">
+            <button onclick="sendQuery()">Send</button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

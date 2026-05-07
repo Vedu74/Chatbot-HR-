@@ -1,0 +1,6 @@
+﻿EmployeeID,Name,Dept,Role,Manager,DOJ,Status
+1001,Aarav Mehta,Sales,Sales Executive,Rohit Verma,2021-06-15,Active
+1002,Neha Sharma,HR,HR Analyst,Prakriti Mishra,2020-03-10,Active
+1003,Rahul Iyer,Engineering,Software Engineer,Anita Rao,2019-11-01,Active
+1004,Priya Nair,Sales,Account Manager,Rohit Verma,2018-08-22,Resigned
+1005,Karan Patel,Finance,Finance Analyst,Sunil Shah,2022-01-05,Active

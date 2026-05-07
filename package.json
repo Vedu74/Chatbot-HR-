@@ -1,0 +1,11 @@
+{
+  "name": "hr-analytics-ai-agent",
+  "version": "1.0.0",
+  "description": "RAG-based HR Analytics Agent for VIT Interview",
+  "main": "app.py",
+  "dependencies": {},
+  "scripts": {
+    "start": "python app.py",
+    "setup": "python setup_db.py"
+  }
+}
